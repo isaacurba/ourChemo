@@ -1,0 +1,42 @@
+package ng.OurChemo.data.models;
+
+import ng.OurChemo.data.repositories.DispensedDrugRepository;
+
+public class DispensedDrug {
+    private Drug drug;
+    private int id;
+    private int quantity;
+    private int totalPrice;
+
+    public Drug getDrug() {
+        return drug;
+    }
+
+    public void setDrug(Drug drug) {
+        this.drug = drug;
+    }
+
+    public int getId() {
+        return id;
+    }
+
+    public void setId(int id) {
+        this.id = id;
+    }
+
+    public int getQuantity() {
+        return quantity;
+    }
+
+    public void setQuantity(int quantity) {
+        this.quantity = quantity;
+    }
+
+    public int getTotalPrice() {
+        return totalPrice;
+    }
+
+    public void setTotalPrice(int totalPrice) {
+        this.totalPrice = totalPrice;
+    }
+}
