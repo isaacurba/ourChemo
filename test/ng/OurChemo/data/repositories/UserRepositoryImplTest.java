@@ -91,6 +91,17 @@ class UserRepositoryImplTest {
         assertEquals(0, userRepository.count());
     }
 
+    @Test
+    public void testToFindByUserName() {
+        user.setUserName("isaacurban0");
+        user.setPassword("1234");
+        user.setFullName("Isaac Urban");
+        userRepository.save(user);
+        User found = userRepository.findByUsername("isaacurban0");
+        assertEquals("isaacurban0", found.getUserName());
+        assertEquals(1, userRepository.count());
+
+    }
 
 
 

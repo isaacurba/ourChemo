@@ -1,8 +1,8 @@
 package ng.OurChemo.services;
 
 import ng.OurChemo.dtos.requests.RegisterUserRequests;
-import ng.OurChemo.dtos.responses.RegisterUSerResponse;
+import ng.OurChemo.dtos.responses.RegisterUserResponse;
 
 public interface AuthServices {
-    RegisterUSerResponse registerChemist(RegisterUserRequests registerUserRequests);
+    RegisterUserResponse registerChemist(RegisterUserRequests registerUserRequests);
 }

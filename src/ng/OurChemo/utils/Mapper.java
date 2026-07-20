@@ -2,6 +2,7 @@ package ng.OurChemo.utils;
 
 import ng.OurChemo.data.models.User;
 import ng.OurChemo.dtos.requests.RegisterUserRequests;
+import ng.OurChemo.dtos.responses.RegisterUserResponse;
 
 public class Mapper {
 
@@ -11,5 +12,12 @@ public class Mapper {
         user.setPassword(request.getPassword());
         user.setUserName(request.getUsername());
         return user;
+    }
+
+    public static RegisterUserResponse mapToUserResponse(User user) {
+        RegisterUserResponse response = new RegisterUserResponse();
+        response.setFullName(user.getFullName());
+        response.setUsername(user.getUserName());
+        return response;
     }
 }

@@ -1,6 +1,6 @@
 package ng.OurChemo.dtos.responses;
 
-public class RegisterUSerResponse {
+public class RegisterUserResponse {
 
     private String username;
     private String fullName;
