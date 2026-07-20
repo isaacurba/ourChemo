@@ -12,20 +12,20 @@ class DispensedDrugsRepositoryImplTest {
     private DispensedDrugsRepository repository;
 
     @BeforeEach
-    void setUp() {
+    public void setUp() {
         repository = new DispensedDrugsRepositoryImpl();
         dispensedDrug = new DispensedDrugs();
     }
 
     @Test
-    void testToSaveDispensedDrugs() {
+    public void testToSaveDispensedDrugs() {
         repository.save(dispensedDrug);
 
         assertEquals(1, repository.count());
     }
 
     @Test
-    void testToSaveTwoDispensedDrugs() {
+    public void testToSaveTwoDispensedDrugs() {
         DispensedDrugs drug1 = new DispensedDrugs();
         DispensedDrugs drug2 = new DispensedDrugs();
 
@@ -36,7 +36,7 @@ class DispensedDrugsRepositoryImplTest {
     }
 
     @Test
-    void testFindDispensedDrugsById() {
+    public void testFindDispensedDrugsById() {
         repository.save(dispensedDrug);
 
         DispensedDrugs found = repository.findById(1);
@@ -46,14 +46,14 @@ class DispensedDrugsRepositoryImplTest {
     }
 
     @Test
-    void testExistsById() {
+    public void testExistsById() {
         repository.save(dispensedDrug);
 
         assertTrue(repository.existsById(1));
     }
 
     @Test
-    void testDeleteById() {
+    public void testDeleteById() {
         repository.save(dispensedDrug);
 
         repository.deleteById(1);
@@ -62,7 +62,7 @@ class DispensedDrugsRepositoryImplTest {
     }
 
     @Test
-    void testDeleteAll() {
+    public void testDeleteAll() {
         repository.save(new DispensedDrugs());
         repository.save(new DispensedDrugs());
 
@@ -72,7 +72,7 @@ class DispensedDrugsRepositoryImplTest {
     }
 
     @Test
-    void testFindAll() {
+    public void testFindAll() {
         repository.save(new DispensedDrugs());
         repository.save(new DispensedDrugs());
 
