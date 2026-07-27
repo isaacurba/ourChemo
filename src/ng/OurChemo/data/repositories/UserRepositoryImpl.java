@@ -7,8 +7,8 @@ import java.util.List;
 
 public class UserRepositoryImpl implements UserRepository {
 
-    private int count;
-    private List<User> users = new ArrayList<>();
+    private static int count;
+    private static final List<User> users = new ArrayList<>();
 
     @Override
     public User save(User user) {
@@ -61,5 +61,11 @@ public class UserRepositoryImpl implements UserRepository {
     @Override
     public int count() {
         return count;
+    }
+
+    @Override
+    public void clear(){
+        users.clear();
+        count = 0;
     }
 }

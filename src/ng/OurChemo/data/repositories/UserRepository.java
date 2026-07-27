@@ -13,4 +13,5 @@ public interface UserRepository {
     List<User> findAll();
     void deleteById(int id);
     int count();
+    void clear();
 }

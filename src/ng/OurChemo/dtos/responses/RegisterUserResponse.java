@@ -3,7 +3,7 @@ package ng.OurChemo.dtos.responses;
 public class RegisterUserResponse {
 
     private String username;
-    private String fullName;
+    private String response;
 
     public String getUsername() {
         return username;
@@ -13,11 +13,11 @@ public class RegisterUserResponse {
         this.username = username;
     }
 
-    public String getFullName() {
-        return fullName;
+    public String getResponse() {
+        return response;
     }
 
-    public void setFullName(String fullName) {
-        this.fullName = fullName;
+    public void setResponse(String response) {
+        this.response = response;
     }
 }

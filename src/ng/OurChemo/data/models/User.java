@@ -7,9 +7,14 @@ public class User {
     private String userName;
     private String fullName;
     private int id;
+    private boolean isLogegdIn;
 
     public void setPassword(String password) {
         this.password = password;
+    }
+
+    public String getPassword() {
+        return password;
     }
 
     public String getUserName() {
@@ -33,5 +38,13 @@ public class User {
     }
 
     public void setId(int id) {this.id = id;}
+
+    public void setIsLogegdIn(boolean isLogegdIn) {
+        this.isLogegdIn = isLogegdIn;
+    }
+
+    public boolean isLogegdIn() {
+        return isLogegdIn;
+    }
 
 }
